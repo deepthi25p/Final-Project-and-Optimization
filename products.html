@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>ShopEase - Products</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Our Products</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="cart.html">Cart (<span id="cart-count">0</span>)</a>
+    </nav>
+  </header>
+
+  <section id="products">
+    <h2>Explore All Products</h2>
+    <div class="product-list">
+      <div class="product">
+        <img src="images/headphones.webp" alt="Wireless Headphones">
+        <h3>Wireless Headphones</h3>
+        <p>$30</p>
+        <button onclick="addToCart('Wireless Headphones', 30)">Add to Cart</button>
+      </div>
+      <div class="product">
+        <img src="images/speaker.webp" alt="Bluetooth Speaker">
+        <h3>Bluetooth Speaker</h3>
+        <p>$45</p>
+        <button onclick="addToCart('Bluetooth Speaker', 45)">Add to Cart</button>
+      </div>
+      <div class="product">
+        <img src="images/watch.webp" alt="Smart Watch">
+        <h3>Smart Watch</h3>
+        <p>$80</p>
+        <button onclick="addToCart('Smart Watch', 80)">Add to Cart</button>
+      </div>
+      <div class="product">
+        <img src="images/charger.jpeg" alt="USB-C Charger">
+        <h3>USB-C Charger</h3>
+        <p>$15</p>
+        <button onclick="addToCart('USB-C Charger', 15)">Add to Cart</button>
+      </div>
+    <div class="product">
+        <img src="images/earbuds.jpeg" alt="True Wireless Earbuds">
+        <h3>True Wireless Earbuds</h3>
+        <p>$25</p>
+        <button onclick="addToCart('True Wireless Earbuds', 25)">Add to Cart</button>
+    </div>
+    <div class="product">
+        <img src="images/powerbank.jpeg" alt="Portable Power Bank">
+        <h3>Portable Power Bank</h3>
+        <p>$22</p>
+        <button onclick="addToCart('Portable Power Bank', 22)">Add to Cart</button>
+    </div>
+    <div class="product">
+        <img src="images/keyboard.webp" alt="Mechanical Keyboard">
+        <h3>Mechanical Keyboard</h3>
+        <p>$60</p>
+        <button onclick="addToCart('Mechanical Keyboard', 60)">Add to Cart</button>
+    </div>
+    <div class="product">
+        <img src="images/mouse.webp" alt="Wireless Mouse">
+        <h3>Wireless Mouse</h3>
+        <p>$18</p>
+        <button onclick="addToCart('Wireless Mouse', 18)">Add to Cart</button>
+    </div>
+    <div class="product">
+        <img src="images/laptopstand.webp" alt="Adjustable Laptop Stand">
+        <h3>Adjustable Laptop Stand</h3>
+        <p>$28</p>
+        <button onclick="addToCart('Adjustable Laptop Stand', 28)">Add to Cart</button>
+    </div>
+    <div class="product">
+        <img src="images/fitnessband.webp" alt="Fitness Band">
+        <h3>Fitness Band</h3>
+        <p>$35</p>
+        <button onclick="addToCart('Fitness Band', 35)">Add to Cart</button>
+    </div>
+    <div class="product">
+        <img src="images/webcam.webp" alt="HD Webcam">
+        <h3>HD Webcam</h3>
+        <p>$40</p>
+        <button onclick="addToCart('HD Webcam', 40)">Add to Cart</button>
+    </div>
+    <div class="product">
+        <img src="images/flashdrive.webp" alt="32GB Flash Drive">
+        <h3>32GB Flash Drive</h3>
+        <p>$10</p>
+        <button onclick="addToCart('32GB Flash Drive', 10)">Add to Cart</button>
+    </div>
+    <div class="product">
+        <img src="images/smartbulb.webp" alt="Smart LED Bulb">
+        <h3>Smart LED Bulb</h3>
+        <p>$12</p>
+        <button onclick="addToCart('Smart LED Bulb', 12)">Add to Cart</button>
+    </div>
+    <div class="product">
+        <img src="images/tablelamp.webp" alt="Table Lamp">
+        <h3>Table Lamp</h3>
+        <p>$20</p>
+        <button onclick="addToCart('Table Lamp', 20)">Add to Cart</button>
+    </div>
+    <div class="product">
+        <img src="images/phonestand.webp" alt="Phone Stand">
+        <h3>Phone Stand</h3>
+        <p>$8</p>
+        <button onclick="addToCart('Phone Stand', 8)">Add to Cart</button>
+    </div>
+    <div class="product">
+        <img src="images/sdcard.webp" alt="64GB SD Card">
+        <h3>64GB SD Card</h3>
+        <p>$16</p>
+        <button onclick="addToCart('64GB SD Card', 16)">Add to Cart</button>
+    </div>
+    <div class="product">
+        <img src="images/gamingmousepad.webp" alt="Gaming Mouse Pad">
+        <h3>Gaming Mouse Pad</h3>
+        <p>$14</p>
+        <button onclick="addToCart('Gaming Mouse Pad', 14)">Add to Cart</button>
+    </div>
+    <div class="product">
+        <img src="images/monitor.webp" alt="24-inch Monitor">
+        <h3>24-inch Monitor</h3>
+        <p>$120</p>
+        <button onclick="addToCart('24-inch Monitor', 120)">Add to Cart</button>
+    </div>
+    <div class="product">
+        <img src="images/hdmicable.webp" alt="HDMI Cable">
+        <h3>HDMI Cable</h3>
+        <p>$7</p>
+        <button onclick="addToCart('HDMI Cable', 7)">Add to Cart</button>
+    </div>
+    <div class="product">
+        <img src="images/deskorganiser.webp" alt="Desk Organizer">
+        <h3>Desk Organizer</h3>
+        <p>$13</p>
+        <button onclick="addToCart('Desk Organizer', 13)">Add to Cart</button>
+    </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

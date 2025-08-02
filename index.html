@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>ShopEase - Home</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Simple E-Commerce Store</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="products.html">Products</a>
+      <a href="cart.html">Cart (<span id="cart-count">0</span>)</a>
+    </nav>
+  </header>
+
+  <section id="home">
+    <h2>Welcome to Simple E-Commerce Store</h2>
+  </section>
+
+  <section id="featured-products">
+    <h2>Featured Products</h2>
+    <div class="product-list">
+      <div class="product">
+        <img src="images/headphones.webp" alt="Wireless Headphones">
+        <h3>Wireless Headphones</h3>
+        <p>$30</p>
+        <button onclick="addToCart('Wireless Headphones', 30)">Add to Cart</button>
+      </div>
+      <div class="product">
+        <img src="images/speaker.webp" alt="Bluetooth Speaker">
+        <h3>Bluetooth Speaker</h3>
+        <p>$45</p>
+        <button onclick="addToCart('Bluetooth Speaker', 45)">Add to Cart</button>
+      </div>
+      <div class="product">
+        <img src="images/watch.webp" alt="Smart Watch">
+        <h3>Smart Watch</h3>
+        <p>$80</p>
+        <button onclick="addToCart('Smart Watch', 80)">Add to Cart</button>
+      </div>
+      <div class="product">
+        <img src="images/earbuds.jpeg" alt="True Wireless Earbuds">
+        <h3>True Wireless Earbuds</h3>
+        <p>$25</p>
+        <button onclick="addToCart('True Wireless Earbuds', 25)">Add to Cart</button>
+    </div>
+    </div>
+    <p><a href="products.html">View All Products →</a></p>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
